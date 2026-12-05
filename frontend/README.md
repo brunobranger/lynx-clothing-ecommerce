@@ -1,4 +1,4 @@
-# Etiqueta — Front
+# Lynx — Front
 
 Tienda de ropa en **React 19 + TypeScript + Vite + Tailwind 4**, conectada al backend Spring Boot (puerto 8080).
 

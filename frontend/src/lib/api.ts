@@ -45,7 +45,7 @@ const DEFAULT_MESSAGES: Record<number, string> = {
   500: 'Algo salió mal de nuestro lado. Probá de nuevo en un rato.',
 }
 
-export const AUTH_EXPIRED_EVENT = 'etiqueta:auth-expired'
+export const AUTH_EXPIRED_EVENT = 'lynx:auth-expired'
 
 interface RequestOptions {
   method?: 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE'

@@ -15,7 +15,7 @@ const NAV = [
 function Logo({ light }: { light?: boolean }) {
   return (
     <Link to="/" className={`font-serif text-3xl leading-none tracking-tight ${light ? 'text-paper' : 'text-ink'}`}>
-      Etiqueta<span className="text-accent">.</span>
+      Lynx<span className="text-accent">.</span>
     </Link>
   )
 }
@@ -206,7 +206,7 @@ function Footer() {
         </div>
       </div>
       <div className="border-t border-paper/10 py-5 text-center text-xs text-paper/50">
-        © {new Date().getFullYear()} Etiqueta. Todos los derechos reservados.
+        © {new Date().getFullYear()} Lynx. Todos los derechos reservados.
       </div>
     </footer>
   )

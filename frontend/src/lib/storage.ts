@@ -1,5 +1,5 @@
-const TOKEN_KEY = 'etiqueta.jwt'
-const CART_KEY = 'etiqueta.cartToken'
+const TOKEN_KEY = 'lynx.jwt'
+const CART_KEY = 'lynx.cartToken'
 
 function read(key: string): string | null {
   try {

@@ -19,7 +19,7 @@ export function ProductImage({ product, className = '' }: { product: Pick<Produc
           className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
         />
       ) : (
-        <div className="flex h-full w-full items-center justify-center font-serif text-4xl text-muted/60">E</div>
+        <div className="flex h-full w-full items-center justify-center font-serif text-4xl text-muted/60">L</div>
       )}
     </div>
   )
