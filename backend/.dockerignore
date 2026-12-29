@@ -1,0 +1,14 @@
+target/
+.git/
+.gitignore
+.env
+.env.*
+exportacion-proyecto*.txt
+media/
+scripts/
+.idea/
+*.iml
+.vscode/
+README.md
+HELP.md
+docker-compose.yml
